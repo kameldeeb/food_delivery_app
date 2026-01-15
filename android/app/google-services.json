@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "839237447954",
+    "firebase_url": "https://svuflutterapp-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "svuflutterapp",
+    "storage_bucket": "svuflutterapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:839237447954:android:2cec649cacb5e0da4443cb",
+        "android_client_info": {
+          "package_name": "com.example.food_delivery_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJ87QdwuJ8t_xrJlQ3Jr4NNM4KF2aEzLA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
